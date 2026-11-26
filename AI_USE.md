@@ -1,8 +1,3 @@
-
-# AI use in JoinMe M2
-
-We used OpenAI Codex to review the M2 setup and demo instructions and compare them with the code and emulator checks.
-
 ## Small change reviewed: saved weather after a failed refresh
 
 - **Proposal:** add a weather panel with a refresh button and a loading message.
