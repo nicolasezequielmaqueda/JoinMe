@@ -22,7 +22,7 @@ The main task is **find Table Tennis → open details → join → find it in My
 
 ## Run it
 
-The app needs a Supabase project, so there are a few setup steps before the first run. [DEPLOY.md](DEPLOY.md) covers the SDK, the database, `local.properties`, the build commands and a demo script.
+For the M2 demo, install the supplied Android APK, open JoinMe online and choose **Sign in**. Use `tester@joinme.test` and the password in the private **JoinMe-M2-access.txt** supplied with the APK. Start with **Activities → Table Tennis → Join activity**. See the [M2 report](M2.md) for the full task and [DEPLOY.md](DEPLOY.md) to build the app from source.
 
 ## Known limitations
 

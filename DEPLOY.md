@@ -1,5 +1,11 @@
 # JoinMe | Build and run on Android
 
+## Open the configured M2 build
+
+Install `JoinMe-M2.apk` on an Android phone (Android 7.0 or later), or drag it onto a running Android emulator. Open **JoinMe** online. Select **Sign in**, enter `tester@joinme.test` in **Email**, enter the password in the private **JoinMe-M2-access.txt** in **Password**, and tap **Sign in**. Open **Activities** to choose an upcoming game. The supplied APK already connects to the team's Supabase project.
+
+## Build from source
+
 Open the folder containing `settings.gradle.kts` in IntelliJ IDEA (with the Android plugin) and sync with the Gradle wrapper. The first build needs internet access to download dependencies.
 
 | Setting | Value |
@@ -56,9 +62,9 @@ The optional iOS target needs a Mac and Xcode. It compiles but has no login or R
 
 ## Demo steps
 
-Use the emulator with the network on. Run the demo seed in Supabase first.
+Use the emulator online. For a separate Supabase project, prepare the fictional accounts and activities with the steps above.
 
-1. Sign in as **demo2@joinme.test** with the password set for that account. **demo1** created Table Tennis.
+1. In the team's APK, sign in as **tester@joinme.test**. If you built the app with your own seeded Supabase project, use **demo2@joinme.test** and the password you set for that user. **demo1** is the creator in the seed example.
 2. Open **Table Tennis**, press **Join activity**, and show **2 of 2**, **FULL** and the entry in **My Activities → Upcoming → Joined**.
 3. Show the validation and preview when creating an activity. Save it, force stop the app, and reopen it with the same account to show the saved list.
 4. Open **Football** and use **Check forecast**. Then turn off Wi-Fi and mobile data, pull to refresh, and show the saved list and the offline message. Reconnect and refresh.
